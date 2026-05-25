@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Premium Leaflet Map Custom Styling - "Map Clear" */
+.leaflet-container {
+  font-family: "Inter", sans-serif !important;
+  background-color: #020617 !important; /* Matches slate-950 background */
+}
+
+/* Clean, clear Leaflet zoom bar */
+.leaflet-bar {
+  border: 1px solid #1e293b !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4) !important;
+}
+
+.leaflet-bar a {
+  background-color: #0f172a !important; /* slate-900 */
+  color: #c084fc !important;
+  color: #10b981 !important; /* emerald accent */
+  border-bottom: 1px solid #1e293b !important;
+  transition: all 0.15s ease;
+}
+
+.leaflet-bar a:hover {
+  background-color: #1e293b !important;
+  color: #34d399 !important;
+}
+
+/* Clearer premium popup with zero default padding padding */
+.leaflet-popup-content-wrapper {
+  background-color: #0f172a !important; /* Slate-900 background */
+  color: #f1f5f9 !important;
+  border: 1px solid #334155 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6) !important;
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+.leaflet-popup-tip {
+  background-color: #0f172a !important;
+  border: 1px solid #334155 !important;
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+/* Styled close button matching dark panel UI */
+.leaflet-popup-close-button {
+  color: #64748b !important;
+  font-size: 14px !important;
+  padding: 6px 8px !important;
+  transition: color 0.15s ease;
+}
+
+.leaflet-popup-close-button:hover {
+  color: #ef4444 !important;
+}
+
